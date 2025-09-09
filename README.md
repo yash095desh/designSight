@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-## Getting Started
+DesignSight
+===========
 
-First, run the development server:
+DesignSight is a full-stack Next.js application for managing projects and images with authentication via Clerk and a MongoDB Atlas backend. This repository includes the source code and deployment setup for Vercel.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+🚀 Live Demo
+-----------
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+🔗 [https://designsight.vercel.app](https://design-sight-lovat.vercel.app/)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+📂 Project Structure
+-------------------
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- /pages – Next.js pages
+- /public/uploads – Image uploads
+- /lib – Database connection utilities
+- /modals – Mongoose models
+- .env.example – Example environment variables
+- README.md – Project documentation
+- TODO.md – List of pending tasks and improvements
 
-## Learn More
+⚙️ Setup Instructions
+--------------------
 
-To learn more about Next.js, take a look at the following resources:
+Local Development
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Clone the repository:
+   git clone https://github.com/yourusername/designsight.git
+   cd designsight
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. Install dependencies:
+   npm install
 
-## Deploy on Vercel
+3. Create a .env file based on .env.example and fill in your credentials.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+4. Run the development server:
+   npm run dev
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Visit http://localhost:3000 to view the app.
+
+Deployment
+----------
+
+This app is deployed on Vercel and connected to MongoDB Atlas.
+
+1. Create a cluster on https://www.mongodb.com/cloud/atlas.
+2. Set up a database user and allow network access.
+3. Create a project in https://vercel.com/, connect to this GitHub repository.
+4. Add environment variables in Vercel’s dashboard as listed in .env.example.
+5. Deploy the project.
+
+🔑 Environment Variables
+----------------------
+
+See .env.example for a list of required environment variables.
+
+📌 Notes
+--------
+
+- Authentication is powered by https://clerk.com/.
+- MongoDB Atlas is used for data storage.
+- All images are stored in /public/uploads.
+- The project includes a TODO.md with pending improvements and known issues.
+
+📄 License
+----------
+
+This project is for educational/demo purposes.
